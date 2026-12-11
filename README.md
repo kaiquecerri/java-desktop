@@ -6,7 +6,7 @@ A small project-management CRUD written in Java. One Maven project starts a **RE
 
 ![Desktop interface (Java Swing)](docs/screenshots/desktop-swing.png)
 
-> The app interface is in Portuguese (the original language of the project).
+> Academic project from FATEC Carapicuíba (see [below](#-academic-project)). The app interface is in Portuguese, the original language of the project.
 
 ---
 
@@ -86,20 +86,15 @@ src/
 ├── api/Api.java         # Javalin routes
 ├── model/Projeto.java   # project entity
 ├── dao/                 # CSV persistence + sample data
-├── service/             # business rules (shared by API and Swing)
+├── service/             # business rules (used by the API and the Swing app)
 ├── util/ErroResponse.java
 ├── view/                # Swing screens and terminal menu
 └── public/              # web UI (HTML + JS)
 ```
 
-## ⚠️ Known limitations
+## 🎓 Academic project
 
-- The Swing app uses the service layer and the CSV directly; it does **not** call the REST API. Only the web UI does.
-- Data is stored as `;`-separated text, so a `;` inside a name or description is not escaped and breaks that line.
-- `GET`/`PUT` with a non-numeric id, or a `PUT` without `nome`/`descricao`, returns a `500` instead of a `400`.
-- `/api/categorias` lists Web/Software/Mobile/Outros, while the screens use Web/Mobile/Desktop/Outro.
-- On Windows, the table header of the Swing screen renders white on white.
-- Learning project: no authentication, no tests, and a CSV file instead of a database.
+This is an academic project built in the **2nd semester** of the **Web Development** course at **FATEC Carapicuíba**, guided by **Prof. Lobianco** and **Prof. Sandra**.
 
 ## 👤 Author
 
